@@ -4,3 +4,8 @@ Pair 1 will take developing Albums further: linking new albums to signed-in user
 
 Pair 2 will work on adding likes and comments to posts, with a view to then applying the same learnings to albums when complete.  
 
+
+
+EOD update: 
+- Albums can be deleted and edited, and only by their owner. Individual images within an album can also be deleted by their owner. 
+- Comments can be added to posts. We've added these as a nested resource, which makes it simple to display the comments relevant to each post in the right place. However, we've run into a problem in submitting the current user's ID when a comment is created. 

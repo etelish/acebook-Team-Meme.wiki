@@ -1,0 +1,3 @@
+- Comments done for posts
+- Likes set up using Votable Gem; working on some jQuery to have them update asynchronously 
+- Profile pictures implemented; working to set a default (Mark Zuckerberg) 

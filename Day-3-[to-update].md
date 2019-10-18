@@ -3,3 +3,5 @@ AM: Following our stand up, we merge yesterday's pull requests. Success! We now 
 Now to add authentication and redirects to every page, and associating new posts with the current user. 
 
 
+
+
